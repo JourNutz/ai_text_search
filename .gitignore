@@ -1,0 +1,41 @@
+# Виртуальное окружение
+venv/
+env/
+ENV/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Файлы данных и индексы (перестраиваются автоматически)
+*.pkl
+*.bin
+*.npy
+faiss_index*.bin
+metadata*.pkl
+chunks*.pkl
+documents.pkl
+
+# Модели LLM (скачиваются отдельно)
+models/
+*.gguf
+*.safetensors
+*.bin
+
+# Логи и временные файлы
+*.log
+*.extracted.txt
+loaded_summary.txt
+
+# Системные файлы Mac
+.DS_Store
+Thumbs.db
+
+# Папки с исходными текстами (если не хотите их публиковать)
+aurora_text/
+aurora_text2/
+# Если хотите сохранить структуру папок, но не файлы, можно создать в каждой .gitkeep
